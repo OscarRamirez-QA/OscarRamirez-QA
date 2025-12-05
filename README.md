@@ -113,4 +113,5 @@ Atención al detalle → detección de inconsistencias en requisitos y diseño
 Comunicación clara → reportes de bugs comprensibles para equipos de desarrollo
 Análisis de procesos → aplicar lógica de negocio en pruebas
 Adaptabilidad → trabajo en entornos cambiantes e internacionales
-Pueden ponerse en contacto via e-mail: oscarramirez649@gmail.com Y mi perfil de Linked in www.linkedin.com/in/oscar-alejandro-ramírez-vergara-679992171
+Pueden ponerse en contacto via [LinkedIn](www.linkedin.com/in/oscarramirezqa) | [Correo](oscarramirez649@gmail.com)
+
